@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./test.css">
+  <title>Моё Портфолио</title>
+
+  <script>
+    window.addEventListener('load', function () {
+      window.scrollTo(0, 0);
+    });
+  </script>
+</head>
+
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Моё Портфолио</div>
+      <ul class="nav-links">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#portfolio">Работы</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home">
+    <div class="container">
+      <div class="home-content">
+        <h1>Привет, я трудяга)</h1>
+        <p>Веб-разработчик | Тестировщик | Инженер</p>
+        <a href="#portfolio" class="btn">Смотреть работы</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">Обо мне</h2>
+      <h4 class="about-subtitle">Бесконечная любовь к жизни</h4>
+      <h4> Тут мои навыки)</h4>
+      <ul>
+        <li>Тестирование</li>
+        <li>Понимание основ технологии блокчейн</li>
+        <li>HTML/CSS</li>
+        <li>Java</li>
+        <li>Дизайн</li>
+        <li>Другие навыки</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Мои работы</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <img src="#" alt="Проект 1">
+          <h3>Проект 1</h3>
+        </div>
+        <div class="portfolio-item">
+          <img src="#" alt="Проект 2">
+          <h3>Проект 2</h3>
+        </div>
+        <div class="portfolio-item">
+          <img src="#" alt="Проект 3">
+          <h3>Проект 3</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Свяжитесь со мной</h2>
+      <div class="contact-form">
+        <div class="form-group">
+          <label for="name">Ваше Имя</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Ваш Email</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Ваш текст</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">Отправить</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy;Все права защищены :)</p>
+    </div>
+  </footer>
+</body>
+
+</html>
